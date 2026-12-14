@@ -1,10 +1,10 @@
 # 👋 Hey, I'm Tarun
 
-### Full Stack Engineer (React · TypeScript · Java · Go · Python) · Currently working in AI Engineering
+### AI Engineer · Previously Full Stack Engineer (React · TypeScript · Java · Go · Python)
 
-I'm a full stack engineer who builds products end to end: React and TypeScript frontends, APIs and services in Java, Go and Python, and the event-driven cloud infrastructure underneath them.
-
-> **🤖 Right now:** I'm working in the AI engineering space, building agent platforms, RAG pipelines, LLM evaluation tooling and AI observability. I care about AI that is grounded, evaluated, observable and safe to ship.
+> **🤖 Now: AI Engineer.** I build agent platforms, RAG pipelines, LLM evaluation tooling and AI observability. I care about AI that is grounded, evaluated, observable and safe to ship.
+>
+> **🛠️ Before: Full Stack Engineer.** I built products end to end: React and TypeScript frontends, APIs and services in Java, Go and Python, and the event-driven cloud infrastructure underneath them. That foundation is why the AI systems I build ship as real, production-grade products.
 
 ---
 
@@ -25,13 +25,13 @@ Cloud & DevOps → AWS • Azure • Terraform • Kubernetes • Docker • Git
 
 ## 🧭 What I've Been Building
 
-**AI engineering (current focus)**
+**Now: AI engineering**
 
 * **Internal agent platform**: async FastAPI + PostgreSQL service that runs agents on LangGraph and deepagents as signed, immutable versions, with autonomy levels, human approval, PII and prompt-injection guards, an approval-gated MCP registry and FinOps budgets.
 * **LLM evaluation platform**: DeepEval + Ragas checks on every pull request, a REST API for runs, datasets and experiments, and an architecture gap analysis.
 * **DB-Agent**: database and repository intelligence with hybrid RAG, text-to-SQL, and a 17-tool MCP server.
 
-**Full stack and backend**
+**Before: full stack engineering**
 
 * **Full stack products**: React + TypeScript frontends on Go, Java and Python services, from consoles and live demos to multi-tenant APIs.
 * **Event-driven backends** in Java, Golang and Node.js on AWS: CDC, Kafka audit relays, archiving pipelines, tagging APIs.
@@ -100,4 +100,4 @@ Claude Certified Architect – Foundations · Claude Partner Badge (Claude Code)
 
 ---
 
-### ⚡ Full stack engineer building AI that is grounded, evaluated and observable, end to end.
+### ⚡ AI engineer with a full stack foundation, building AI that is grounded, evaluated and observable.
