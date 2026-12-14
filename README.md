@@ -9,11 +9,12 @@ I build production AI systems and the backends underneath them: agent platforms,
 ## 🚀 What I Work With
 
 ```text
-AI & Agents    → LangGraph • deepagents • LangChain • MCP • RAG • Hybrid Retrieval • LLM-as-a-Judge
+AI & Agents    → LangGraph • deepagents • LangChain • MCP • RAG • Hybrid Retrieval • LLM-as-a-Judge • Ollama
 Evaluation     → DeepEval • Ragas • Golden Datasets • Regression Gates
-LLMOps         → Langfuse • OpenTelemetry • Datadog • Token & Cost Metrics
+LLMOps         → Langfuse • OpenTelemetry • Datadog • Prometheus • Token & Cost Metrics
 Languages      → Python • Java • Golang • TypeScript • JavaScript • SQL
-Backend        → FastAPI • Spring Boot • Node.js • REST • GraphQL • Microservices
+Backend        → FastAPI • Spring Boot • Node.js • REST • GraphQL • Microservices • Transactional Outbox
+Frontend       → React • TypeScript • Vite
 Data           → PostgreSQL • MongoDB • DynamoDB • Kafka • Debezium • ChromaDB
 Cloud & DevOps → AWS • Azure • Terraform • Kubernetes • Docker • GitHub Actions
 ```
@@ -30,10 +31,13 @@ Cloud & DevOps → AWS • Azure • Terraform • Kubernetes • Docker • Git
 
 ---
 
-## 📌 Pinned Projects
+## 📌 Featured Projects
 
-* [Agentic-notification](https://github.com/rtrtarun/Agentic-notification): attention-orchestration platform where critical events bypass AI and only low-risk events are classified (Go, Java, React, NATS, PostgreSQL).
-* [quick-comers-observability-poc](https://github.com/rtrtarun/quick-comers-observability-poc): reusable observability module giving any Spring Boot service correlated logs, traces and metrics (Java, OpenTelemetry, Prometheus, Docker).
+* [Jeevora](https://github.com/rtrtarun/Jeevora): care-loop orchestration platform where every case always has an owner, a next action and a due date, and closes only with evidence and a clinician's confirmation. Deterministic workflow core, human-governed AI, full audit trail ([live demo](https://rtrtarun.github.io/Jeevora/)) (Python, FastAPI, React, PostgreSQL row-level security, OIDC).
+* [waitlist-service](https://github.com/rtrtarun/waitlist-service): course enrollment with capacity, prerequisites and a FIFO waitlist that promotes the earliest eligible learner atomically under concurrent requests; 623 tests, JWT auth with RBAC, OTLP telemetry (Java 21, PostgreSQL, Docker).
+* [agentic-notification](https://github.com/rtrtarun/agentic-notification) (AgentPulse): attention-orchestration platform with deterministic rules for critical alerts, optional AI for the rest and durable delivery; Go and Java services on one shared HTTP contract, a React console and an MCP server (Go, Java, React, PostgreSQL).
+* [taskify](https://github.com/rtrtarun/taskify): multi-tenant task service that hands every notification decision to AgentPulse through a transactional outbox, with five optional AI agents that wait for human approval (Go, PostgreSQL, Ollama, OpenTelemetry, Prometheus).
+* [quick-comers-observability](https://github.com/rtrtarun/quick-comers-observability): reusable observability module giving any Spring Boot service correlated logs, traces and metrics (Java, OpenTelemetry, Prometheus, Docker).
 
 ---
 
