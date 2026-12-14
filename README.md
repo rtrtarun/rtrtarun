@@ -1,8 +1,10 @@
 # 👋 Hey, I'm Tarun
 
-### AI Engineer · Backend Engineer (Java, Golang) · Agent & Platform Builder
+### Full Stack Engineer (React · TypeScript · Java · Go · Python) · Currently working in AI Engineering
 
-I build production AI systems and the backends underneath them: agent platforms, RAG pipelines, evaluation tooling, and event-driven cloud services. I care about AI that is grounded, evaluated, observable and safe to ship.
+I'm a full stack engineer who builds products end to end: React and TypeScript frontends, APIs and services in Java, Go and Python, and the event-driven cloud infrastructure underneath them.
+
+> **🤖 Right now:** I'm working in the AI engineering space, building agent platforms, RAG pipelines, LLM evaluation tooling and AI observability. I care about AI that is grounded, evaluated, observable and safe to ship.
 
 ---
 
@@ -23,9 +25,15 @@ Cloud & DevOps → AWS • Azure • Terraform • Kubernetes • Docker • Git
 
 ## 🧭 What I've Been Building
 
+**AI engineering (current focus)**
+
 * **Internal agent platform**: async FastAPI + PostgreSQL service that runs agents on LangGraph and deepagents as signed, immutable versions, with autonomy levels, human approval, PII and prompt-injection guards, an approval-gated MCP registry and FinOps budgets.
 * **LLM evaluation platform**: DeepEval + Ragas checks on every pull request, a REST API for runs, datasets and experiments, and an architecture gap analysis.
 * **DB-Agent**: database and repository intelligence with hybrid RAG, text-to-SQL, and a 17-tool MCP server.
+
+**Full stack and backend**
+
+* **Full stack products**: React + TypeScript frontends on Go, Java and Python services, from consoles and live demos to multi-tenant APIs.
 * **Event-driven backends** in Java, Golang and Node.js on AWS: CDC, Kafka audit relays, archiving pipelines, tagging APIs.
 * **Observability**: shared OpenTelemetry/Datadog libraries with customer-context log enrichment.
 
@@ -43,6 +51,7 @@ Cloud & DevOps → AWS • Azure • Terraform • Kubernetes • Docker • Git
 
 ## 🎯 Areas of Interest
 
+* Full stack product engineering, from UI to infrastructure
 * Agentic systems and the MCP ecosystem
 * LLM evaluation, guardrails and AI observability
 * Retrieval-Augmented Generation and hybrid search
@@ -70,6 +79,7 @@ Claude Certified Architect – Foundations · Claude Partner Badge (Claude Code)
 
 ## 🤝 Open to Collaborate On
 
+* Full stack web applications (React + Go/Java/Python)
 * Agent and RAG projects
 * LLM evaluation and observability tooling
 * Backend services in Go and Java
@@ -90,4 +100,4 @@ Claude Certified Architect – Foundations · Claude Partner Badge (Claude Code)
 
 ---
 
-### ⚡ Building AI that is grounded, evaluated and observable, on backends that scale.
+### ⚡ Full stack engineer building AI that is grounded, evaluated and observable, end to end.
